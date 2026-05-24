@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Recap"
+  short_description: "Summarize the current Codex thread in one or two sentences."
+  default_prompt: "Recap this session in one or two sentences."
